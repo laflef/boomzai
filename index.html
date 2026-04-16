@@ -1,0 +1,2197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Boomzai — Executive Personal Branding | Be Impossible To Ignore</title>
+<meta name="description" content="Boomzai is the executive personal branding agency that makes founders, CEOs, and senior professionals impossible to ignore in their industry. LinkedIn content, visibility audits, event content packages, and executive PR — globally.">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="Boomzai — We Make You Impossible To Ignore">
+<meta property="og:description" content="The personal brand agency for executives and founders who are tired of being overlooked.">
+<meta property="og:type" content="website">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Boomzai","description":"Executive personal branding agency helping CEOs, founders and senior professionals build global visibility through LinkedIn content, thought leadership and conference content strategy.","url":"https://boomzai.com","serviceType":["Personal Branding","LinkedIn Ghostwriting","Executive PR","Thought Leadership","Conference Content Strategy"],"areaServed":"Worldwide","slogan":"We make you impossible to ignore in your industry"}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@300;400;500&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@200;300;400;500&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  /* Base palette */
+  --paper:#F4EFE6;
+  --ink:#0E0C08;
+  --ink-mid:#2A2519;
+  --ink-light:#5C5347;
+  --ink-faint:#9E9488;
+  --rule:rgba(14,12,8,.12);
+  --rule-strong:rgba(14,12,8,.28);
+
+  /* Accent — deep olive: controlled, precise, intentional */
+  --accent:#5C6B5A;
+  --accent-light:#A8B3A2;
+  --accent-bg:rgba(92,107,90,.06);
+  --accent-rule:rgba(92,107,90,.22);
+}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;font-size:16px;}
+body{
+  background:var(--paper);
+  color:var(--ink);
+  font-family:'DM Sans',sans-serif;
+  font-weight:300;
+  overflow-x:hidden;
+  cursor:none;
+}
+@media(hover:none),(pointer:coarse){
+  body{cursor:auto;}
+  #cur,#cur-ring{display:none !important;}
+}
+
+/* CURSOR */
+#cur{
+  position:fixed;width:5px;height:5px;
+  background:var(--ink);border-radius:50%;
+  pointer-events:none;z-index:9999;
+  transform:translate(-50%,-50%);
+}
+#cur-ring{
+  position:fixed;width:28px;height:28px;
+  border:1px solid rgba(17,16,9,.35);
+  border-radius:50%;pointer-events:none;
+  z-index:9998;transform:translate(-50%,-50%);
+  transition:all .15s ease;
+}
+
+/* HORIZONTAL RULE SYSTEM */
+.rule{height:1px;background:var(--rule-strong);width:100%;}
+.rule-light{height:1px;background:var(--rule);width:100%;}
+
+/* NAV — Won J You style: numbered sections as nav */
+nav{
+  position:fixed;top:0;left:0;right:0;z-index:200;
+  display:flex;justify-content:space-between;align-items:center;
+  padding:22px 52px;
+  background:transparent;
+  transition:background .3s ease, border-color .3s ease;
+  border-bottom:1px solid transparent;
+}
+nav.scrolled{
+  background:rgba(244,239,230,.97);
+  border-bottom:1px solid var(--rule);
+  backdrop-filter:blur(12px);
+  -webkit-backdrop-filter:blur(12px);
+}
+nav.scrolled-dark{
+  background:rgba(14,12,8,.97);
+  border-bottom:1px solid rgba(92,107,90,.2);
+  backdrop-filter:blur(12px);
+  -webkit-backdrop-filter:blur(12px);
+}
+nav.scrolled-dark .nav-logo{color:var(--paper);}
+nav.scrolled-dark .nav-sections a{color:rgba(245,240,232,.6);}
+nav.scrolled-dark .nav-sections a:hover{color:var(--paper);}
+nav.scrolled-dark .nav-sections .roman{color:rgba(245,240,232,.3);}
+nav.scrolled-dark .nav-cta-link{color:var(--accent-light);border-bottom-color:var(--accent-light);}
+nav.scrolled-dark .nav-hamburger span{background:var(--paper);}
+.nav-logo{
+  font-family:'IBM Plex Mono',monospace;
+  font-size:17px;letter-spacing:.06em;
+  color:var(--ink);text-decoration:none;
+  font-weight:400;
+}
+.nav-sections{
+  display:flex;gap:36px;list-style:none;
+}
+.nav-sections a{
+  font-family:'IBM Plex Mono',monospace;
+  font-size:14px;color:var(--ink-light);
+  text-decoration:none;letter-spacing:.05em;
+  transition:color .2s;
+  display:flex;gap:6px;align-items:baseline;
+}
+.nav-sections a:hover{color:var(--ink);}
+.nav-sections .roman{
+  font-size:11px;color:var(--ink-faint);
+}
+.nav-cta-link{
+  font-family:'IBM Plex Mono',monospace;
+  font-size:14px;color:var(--accent);
+  text-decoration:none;letter-spacing:.05em;
+  border-bottom:1px solid var(--accent);
+  padding-bottom:1px;
+  transition:opacity .2s;
+}
+.nav-cta-link:hover{opacity:.6;}
+
+/* =====================
+   HERO — WON J YOU STYLE
+   Full editorial cover
+===================== */
+.hero{
+  min-height:100vh;
+  display:grid;
+  grid-template-rows:1fr auto;
+  padding:0;
+  position:relative;
+  overflow:hidden;
+  background:var(--paper);
+}
+
+.hero-top{
+  padding:120px 52px 60px;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:40px;
+  align-items:end;
+  position:relative;
+}
+
+/* BIG SECTION LABEL — Won J You style */
+.section-roman{
+  font-family:'IBM Plex Mono',monospace;
+  font-size:13px;color:var(--ink-faint);
+  letter-spacing:.12em;text-transform:uppercase;
+  display:flex;align-items:center;gap:12px;
+  margin-bottom:40px;
+}
+.section-roman .num{
+  font-size:11px;color:var(--accent);
+  border:1px solid var(--accent-rule);
+  padding:3px 8px;
+}
+
+.hero-headline{
+  grid-column:1/-1;
+  font-family:'Libre Baskerville',serif;
+  font-size:clamp(64px,10vw,148px);
+  font-weight:400;
+  line-height:.9;
+  letter-spacing:-.02em;
+  position:relative;
+}
+.hero-headline .italic-word{font-style:italic;color:var(--accent);}
+.hero-headline .outline-word{
+  -webkit-text-stroke:2px var(--ink);
+  color:transparent;
+  opacity:.35;
+}
+.hero-headline .shift-right{
+  display:block;
+  padding-left:clamp(80px,15vw,220px);
+}
+.hero-headline .shift-more{
+  display:block;
+  padding-left:clamp(160px,28vw,400px);
+}
+
+.hero-meta{
+  padding:40px 52px;
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:0;
+  border-top:1px solid var(--rule-strong);
+}
+.hero-meta-item{
+  padding:28px 32px;
+  border-right:1px solid var(--rule);
+}
+.hero-meta-item:first-child{padding-left:0;}
+.hero-meta-item:last-child{border-right:none;}
+.meta-label{
+  font-family:'IBM Plex Mono',monospace;
+  font-size:11px;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--ink-faint);margin-bottom:10px;
+}
+.meta-value{
+  font-size:16px;color:var(--ink);line-height:1.65;
+}
+.meta-value strong{font-weight:500;}
+
+/* SCROLL CTA */
+.scroll-cta{
+  position:absolute;bottom:48px;right:52px;
+  display:flex;align-items:center;gap:10px;
+  font-family:'IBM Plex Mono',monospace;
+  font-size:11px;letter-spacing:.15em;text-transform:uppercase;
+  color:var(--ink-light);
+  animation:bounce 2s ease infinite;
+}
+.scroll-cta::before{
+  content:'↓';font-size:16px;color:var(--accent);
+}
+@keyframes bounce{0%,100%{transform:translateY(0);}50%{transform:translateY(6px);}}
+@keyframes slide{from{transform:translateX(0);}to{transform:translateX(-50%);}}
+
+/* TRUSTED BY BANNER */
+.trusted-banner{
+  display:flex;
+  align-items:stretch;
+  border-top:1px solid rgba(92,107,90,.25);
+  border-bottom:1px solid rgba(92,107,90,.25);
+  background:var(--ink);
+  overflow:hidden;
+  min-height:72px;
+}
+.trusted-label{
+  flex-shrink:0;
+  display:flex;align-items:center;
+  padding:0 32px;
+  font-family:'IBM Plex Mono',monospace;
+  font-size:10px;letter-spacing:.25em;text-transform:uppercase;
+  color:var(--accent-light);
+  border-right:1px solid rgba(92,107,90,.3);
+  white-space:nowrap;
+  background:transparent;
+  min-width:160px;
+}
+.trusted-track-wrap{
+  overflow:hidden;flex:1;
+  display:flex;align-items:center;
+}
+.trusted-track{
+  display:flex;align-items:center;gap:0;
+  animation:slide 45s linear infinite;
+  width:max-content;
+}
+.trusted-item{
+  display:flex;flex-direction:column;justify-content:center;
+  padding:0 40px;gap:3px;
+}
+.trusted-co{
+  font-family:'IBM Plex Mono',monospace;
+  font-size:14px;letter-spacing:.06em;
+  color:rgba(245,240,232,.75);
+  white-space:nowrap;font-weight:400;
+}
+.trusted-cat{
+  font-family:'IBM Plex Mono',monospace;
+  font-size:9px;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--accent);white-space:nowrap;
+}
+.trusted-sep{
+  font-size:20px;color:rgba(92,107,90,.3);
+  flex-shrink:0;padding:0 4px;
+  line-height:1;
+}
+
+@media(max-width:768px){
+  .trusted-label{min-width:120px;padding:0 20px;font-size:9px;}
+  .trusted-item{padding:0 28px;}
+  .trusted-co{font-size:12px;}
+}
+
+/* =====================
+   SECTION STYLE — Won J You editorial
+===================== */
+.editorial-section{
+  padding:100px 52px;
+  position:relative;
+}
+
+/* PROBLEM — large editorial text */
+.problem-editorial{
+  background:var(--paper);
+}
+.editorial-intro{
+  display:grid;
+  grid-template-columns:200px 1fr;
+  gap:60px;
+  margin-bottom:80px;
+  align-items:start;
+}
+.editorial-label-vert{
+  font-family:'IBM Plex Mono',monospace;
+  font-size:11px;letter-spacing:.25em;text-transform:uppercase;
+  color:var(--ink-faint);
+  writing-mode:vertical-rl;
+  transform:rotate(180deg);
+  height:fit-content;
+  padding-top:8px;
+}
+.editorial-big-text{
+  font-family:'Libre Baskerville',serif;
+  font-size:clamp(28px,4vw,54px);
+  font-weight:400;line-height:1.1;
+  letter-spacing:-.01em;
+}
+.editorial-big-text em{font-style:italic;color:var(--accent);}
+
+/* PAINS GRID — Won J You card style */
+.pains-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:0;
+  border:1px solid var(--rule-strong);
+}
+.pain-editorial{
+  padding:48px 40px;
+  border-right:1px solid var(--rule);
+  position:relative;transition:background .3s;
+}
+.pain-editorial:last-child{border-right:none;}
+.pain-editorial:hover{background:var(--accent-bg);}
+.pain-roman{
+  font-family:'Libre Baskerville',serif;
+  font-size:80px;font-weight:400;font-style:italic;
+  color:rgba(92,107,90,.1);
+  line-height:1;margin-bottom:24px;
+}
+.pain-title-ed{
+  font-family:'Libre Baskerville',serif;
+  font-size:22px;font-weight:400;
+  margin-bottom:14px;line-height:1.2;
+  color:var(--ink);
+}
+.pain-editorial:hover .pain-title-ed{color:var(--accent);}
+.pain-desc-ed{
+  font-size:16px;color:var(--ink-light);line-height:1.75;
+}
+
+/* REFRAME — Won J You centered editorial */
+.reframe-editorial{
+  background:var(--ink);
+  color:var(--paper);
+  padding:120px 52px;
+  text-align:center;
+  position:relative;overflow:hidden;
+}
+.reframe-editorial::before{
+  content:'"';
+  font-family:'Libre Baskerville',serif;
+  font-size:400px;
+  color:rgba(245,240,232,.03);
+  position:absolute;top:-80px;left:50%;
+  transform:translateX(-50%);
+  line-height:1;pointer-events:none;
+}
+.reframe-q{
+  font-family:'Libre Baskerville',serif;
+  font-size:clamp(24px,3.5vw,48px);
+  font-weight:400;font-style:italic;
+  line-height:1.2;max-width:900px;
+  margin:0 auto 32px;position:relative;
+}
+.reframe-q .non-italic{font-style:normal;color:rgba(245,240,232,.9);}
+.reframe-body{
+  font-size:18px;color:rgba(245,240,232,.65);
+  max-width:560px;margin:0 auto;line-height:1.8;
+}
+.reframe-body strong{color:var(--paper);font-weight:500;}
+
+/* STATS — Won J You: big numbers, grid */
+.stats-editorial{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  border-top:1px solid var(--rule-strong);
+  border-bottom:1px solid var(--rule-strong);
+}
+.stat-ed{
+  padding:56px 44px;
+  border-right:1px solid var(--rule);
+  position:relative;
+}
+.stat-ed:last-child{border-right:none;}
+.stat-ed-num{
+  font-family:'Libre Baskerville',serif;
+  font-size:clamp(44px,5vw,72px);
+  font-weight:400;line-height:1;
+  margin-bottom:12px;letter-spacing:-.02em;
+  color:var(--accent);
+}
+.stat-ed-num.stat-long{
+  font-size:clamp(28px,3.5vw,48px);
+  letter-spacing:-.01em;
+}
+.stat-ed-label{
+  font-family:'IBM Plex Mono',monospace;
+  font-size:13px;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--ink-light);line-height:1.6;
+}
+
+/* HOW IT WORKS — Won J You numbered editorial */
+.how-editorial{background:var(--paper);}
+.how-header{
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:80px;margin-bottom:80px;align-items:end;
+}
+.how-h2{
+  font-family:'Libre Baskerville',serif;
+  font-size:clamp(36px,4.5vw,60px);
+  font-weight:400;line-height:1.05;
+  letter-spacing:-.01em;
+}
+.how-h2 em{font-style:italic;color:var(--accent);}
+.how-intro-text{
+  font-size:17px;color:var(--ink-light);
+  line-height:1.8;align-self:end;
+}
+.how-intro-text strong{color:var(--ink);font-weight:400;}
+
+.steps-editorial{display:flex;flex-direction:column;gap:0;}
+.step-editorial{
+  display:grid;
+  grid-template-columns:80px 1fr 1fr;
+  gap:0;
+  border-bottom:1px solid var(--rule);
+  padding:48px 0;
+  align-items:start;
+  transition:background .3s;
+}
+.step-editorial:hover{background:rgba(14,12,8,.04);}
+.step-editorial:first-child{border-top:1px solid var(--rule);}
+.step-ed-num{
+  font-family:'Libre Baskerville',serif;
+  font-size:40px;font-weight:400;font-style:italic;
+  color:var(--accent-light);opacity:.5;line-height:1;
+  padding-right:40px;
+}
+.step-ed-left h3{
+  font-family:'Libre Baskerville',serif;
+  font-size:24px;font-weight:400;
+  margin-bottom:12px;line-height:1.2;
+}
+.step-ed-left p{
+  font-size:16px;color:var(--ink-light);
+  line-height:1.75;max-width:380px;
+}
+.step-ed-left p strong{color:var(--ink);font-weight:400;}
+.step-ed-right{
+  padding-left:60px;
+  border-left:1px solid var(--rule);
+  display:flex;flex-direction:column;gap:10px;
+}
+.step-detail-ed{
+  display:flex;gap:12px;
+  font-size:15px;color:var(--ink-light);
+  line-height:1.5;padding:8px 0;
+  border-bottom:1px solid var(--rule);
+}
+.step-detail-ed:last-child{border-bottom:none;}
+.step-detail-ed::before{
+  content:'—';color:var(--ink-faint);flex-shrink:0;
+}
+
+/* WHAT WE DO */
+.what-editorial{background:rgba(14,12,8,.04);}
+.what-grid-ed{
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:100px;align-items:start;
+}
+.what-left-ed h2{
+  font-family:'Libre Baskerville',serif;
+  font-size:clamp(32px,4vw,52px);
+  font-weight:400;line-height:1.1;
+  margin-bottom:32px;letter-spacing:-.01em;
+}
+.what-left-ed h2 em{font-style:italic;color:var(--accent);}
+.what-left-ed p{
+  font-size:16px;color:var(--ink-light);
+  line-height:1.8;margin-bottom:16px;
+}
+.what-left-ed p strong{color:var(--ink);font-weight:400;}
+.signal-block{
+  margin-top:36px;
+  padding:28px 0;
+  border-top:2px solid var(--accent);
+  border-bottom:1px solid var(--rule-strong);
+}
+.signal-block p{
+  font-family:'Libre Baskerville',serif;
+  font-size:18px;font-style:italic;
+  color:var(--ink);line-height:1.5;margin:0;
+}
+
+.services-ed{display:flex;flex-direction:column;gap:0;}
+.service-ed{
+  display:grid;grid-template-columns:40px 1fr;
+  gap:24px;padding:24px 0;
+  border-bottom:1px solid var(--rule);
+  align-items:start;transition:all .25s;cursor:none;
+}
+.service-ed:hover{padding-left:12px;border-left:2px solid var(--accent);}
+.service-ed-num{
+  font-family:'IBM Plex Mono',monospace;
+  font-size:12px;color:var(--accent);
+  letter-spacing:.1em;padding-top:3px;
+}
+.service-ed-content h4{
+  font-size:16px;font-weight:500;
+  margin-bottom:6px;letter-spacing:.01em;
+}
+.service-ed-content p{font-size:15px;color:var(--ink-light);line-height:1.65;}
+
+/* SYSTEM SECTION — black bg, Won J You quote style */
+.system-editorial{
+  background:var(--ink);color:var(--paper);
+  padding:100px 52px;
+}
+.system-grid{
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:100px;align-items:center;
+}
+.system-left h2{
+  font-family:'Libre Baskerville',serif;
+  font-size:clamp(32px,4vw,52px);
+  font-weight:400;font-style:italic;
+  line-height:1.1;margin-bottom:32px;
+  color:var(--paper);
+}
+.system-left h2 .non-italic{font-style:normal;}
+.system-left p{
+  font-size:16px;color:rgba(245,240,232,.7);
+  line-height:1.8;margin-bottom:16px;
+}
+.system-left p strong{color:var(--paper);font-weight:500;}
+.vs-table{display:flex;flex-direction:column;gap:0;}
+.vs-row{
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:0;border-bottom:1px solid rgba(245,240,232,.08);
+}
+.vs-row-header{
+  grid-template-columns:1fr 1fr;
+  padding:0 0 16px;margin-bottom:4px;
+}
+.vs-col-label{
+  font-family:'IBM Plex Mono',monospace;
+  font-size:11px;letter-spacing:.2em;text-transform:uppercase;
+  color:rgba(245,240,232,.4);padding:0 24px 0 0;
+}
+.vs-col-label.good{color:rgba(245,240,232,.8);}
+.vs-cell{
+  padding:14px 24px 14px 0;
+  font-size:15px;color:rgba(245,240,232,.55);
+  line-height:1.5;border-right:1px solid rgba(245,240,232,.08);
+}
+.vs-cell.good{
+  color:rgba(245,240,232,.9);
+  padding-left:24px;border-right:none;
+}
+.vs-cell::before{content:'✕ ';font-size:12px;color:rgba(255,120,100,.5);}
+.vs-cell.good::before{content:'✦ ';font-size:11px;color:rgba(245,240,232,.6);}
+
+/* CONFERENCES */
+.conf-editorial{background:var(--paper);}
+.conf-header{
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:80px;margin-bottom:80px;align-items:end;
+}
+.conf-h2{
+  font-family:'Libre Baskerville',serif;
+  font-size:clamp(32px,4vw,54px);
+  font-weight:400;line-height:1.05;letter-spacing:-.01em;
+}
+.conf-h2 em{font-style:italic;color:var(--accent);}
+.conf-intro{font-size:16px;color:var(--ink-light);line-height:1.8;align-self:end;}
+.conf-intro strong{color:var(--ink);font-weight:400;}
+
+.conf-list{display:flex;flex-direction:column;gap:0;}
+.conf-row{
+  display:grid;grid-template-columns:160px 1fr 200px;
+  gap:0;border-bottom:1px solid var(--rule);
+  padding:36px 0;align-items:start;
+  transition:background .25s;cursor:none;
+}
+.conf-row:first-child{border-top:1px solid var(--rule);}
+.conf-row:hover{background:var(--accent-bg);padding-left:16px;}
+.conf-region-ed{
+  font-family:'IBM Plex Mono',monospace;
+  font-size:11px;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--accent);padding-top:4px;
+}
+.conf-info h3{
+  font-family:'Libre Baskerville',serif;
+  font-size:22px;font-weight:400;margin-bottom:8px;
+}
+.conf-info p{font-size:15px;color:var(--ink-light);line-height:1.65;max-width:500px;}
+.conf-date-ed{
+  font-family:'IBM Plex Mono',monospace;
+  font-size:13px;color:var(--ink-light);
+  text-align:right;padding-top:4px;
+  letter-spacing:.04em;
+}
+.conf-tags-ed{
+  display:flex;gap:6px;flex-wrap:wrap;margin-top:10px;
+}
+.conf-tag-ed{
+  font-size:11px;letter-spacing:.1em;text-transform:uppercase;
+  border:1px solid var(--rule-strong);
+  padding:4px 10px;color:var(--ink-light);
+}
+
+.sprint-editorial{
+  margin-top:60px;
+  display:grid;grid-template-columns:1fr auto;
+  gap:80px;align-items:center;
+  padding:52px;
+  border:1px solid var(--rule-strong);
+  border-left:4px solid var(--accent);
+  background:var(--ink);color:var(--paper);
+}
+.sprint-ed-left h3{
+  font-family:'Libre Baskerville',serif;
+  font-size:28px;font-weight:400;font-style:italic;
+  margin-bottom:12px;color:var(--paper);
+}
+.sprint-ed-left p{
+  font-size:16px;color:rgba(245,240,232,.65);
+  line-height:1.75;max-width:580px;
+}
+.sprint-ed-price{text-align:right;flex-shrink:0;}
+.sprint-price-num{
+  font-family:'Libre Baskerville',serif;
+  font-size:56px;font-weight:400;
+  color:var(--paper);line-height:1;
+}
+.sprint-price-label{
+  font-family:'IBM Plex Mono',monospace;
+  font-size:12px;color:rgba(245,240,232,.5);
+  letter-spacing:.12em;margin-top:4px;
+}
+
+/* CASE STUDIES */
+.cases-editorial{background:rgba(14,12,8,.04);}
+.cases-header{
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:80px;margin-bottom:80px;align-items:end;
+}
+.cases-h2{
+  font-family:'Libre Baskerville',serif;
+  font-size:clamp(32px,4vw,52px);
+  font-weight:400;line-height:1.05;
+}
+.cases-h2 em{font-style:italic;color:var(--accent);}
+.cases-intro{font-size:16px;color:var(--ink-light);line-height:1.8;align-self:end;}
+
+.case-editorial{
+  margin-bottom:0;
+  border:1px solid var(--rule-strong);
+  margin-bottom:2px;
+}
+.case-top-bar{
+  display:grid;grid-template-columns:1fr auto;
+  gap:40px;align-items:center;
+  padding:32px 52px;
+  border-bottom:1px solid var(--rule);
+  background:var(--paper);
+}
+.case-tag-ed{
+  font-family:'IBM Plex Mono',monospace;
+  font-size:12px;letter-spacing:.15em;text-transform:uppercase;
+  color:var(--accent);
+}
+.case-results-ed{
+  display:flex;gap:48px;
+}
+.result-ed{text-align:right;}
+.result-ed-num{
+  font-family:'Libre Baskerville',serif;
+  font-size:28px;font-weight:400;line-height:1;
+  color:var(--accent);
+}
+.result-ed-label{
+  font-family:'IBM Plex Mono',monospace;
+  font-size:11px;color:var(--ink-faint);
+  letter-spacing:.1em;margin-top:3px;
+}
+
+.case-title-ed{
+  font-family:'Libre Baskerville',serif;
+  font-size:clamp(28px,3.5vw,44px);
+  font-weight:400;line-height:1.05;
+  padding:48px 52px 0;
+}
+.case-title-ed em{font-style:italic;color:var(--accent);}
+.case-meta-ed{
+  display:flex;gap:40px;flex-wrap:wrap;
+  padding:16px 52px 40px;
+  border-bottom:1px solid var(--rule);
+}
+.case-meta-ed-item{
+  font-family:'IBM Plex Mono',monospace;
+  font-size:13px;color:var(--ink-light);letter-spacing:.06em;
+}
+.case-meta-ed-item strong{color:var(--ink);font-weight:500;}
+
+.case-body-ed{
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:0;
+}
+.case-story-ed{
+  padding:48px 52px;border-right:1px solid var(--rule);
+}
+.case-story-ed p{
+  font-size:16px;color:var(--ink-light);
+  line-height:1.8;margin-bottom:16px;
+}
+.case-story-ed p strong{color:var(--ink);font-weight:400;}
+.case-quote-ed{
+  margin-top:32px;padding:24px 0 24px 24px;
+  border-top:none;
+  border-left:3px solid var(--accent);
+}
+.case-quote-ed p{
+  font-family:'Libre Baskerville',serif;
+  font-size:19px;font-style:italic;
+  color:var(--ink);line-height:1.6;margin:0;
+}
+.case-quote-ed cite{
+  display:block;font-style:normal;
+  font-family:'IBM Plex Mono',monospace;
+  font-size:12px;color:var(--ink-faint);
+  letter-spacing:.08em;margin-top:12px;
+}
+.case-outcomes-ed{padding:48px 52px;}
+.outcome-ed{
+  display:flex;justify-content:space-between;
+  align-items:baseline;gap:20px;
+  padding:14px 0;border-bottom:1px solid var(--rule);
+  font-size:15px;
+}
+.outcome-ed-label{color:var(--ink-light);}
+.outcome-ed-value{
+  color:var(--ink);font-weight:400;
+  text-align:right;max-width:220px;line-height:1.4;
+  font-family:'IBM Plex Mono',monospace;
+  font-size:14px;
+}
+.outcome-ed-value.highlight{
+  font-family:'Libre Baskerville',serif;
+  font-size:17px;font-style:italic;
+  color:var(--accent);
+}
+
+/* PACKAGES */
+.packages-editorial{background:var(--paper);}
+.pkg-header-ed{
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:80px;margin-bottom:80px;align-items:end;
+}
+.pkg-h2-ed{
+  font-family:'Libre Baskerville',serif;
+  font-size:clamp(32px,4vw,52px);
+  font-weight:400;line-height:1.05;
+}
+.pkg-h2-ed em{font-style:italic;color:var(--accent);}
+.pkg-intro-ed{font-size:16px;color:var(--ink-light);line-height:1.8;align-self:end;}
+
+
+.pkg-grid-ed{
+  display:grid;grid-template-columns:repeat(3,1fr);
+  gap:0;border:1px solid var(--rule-strong);
+}
+.pkg-card-ed{
+  padding:48px 40px;
+  border-right:1px solid var(--rule);
+  position:relative;transition:background .3s;
+}
+.pkg-card-ed:last-child{border-right:none;}
+.pkg-card-ed:hover{background:rgba(14,12,8,.04);}
+.pkg-card-ed.featured-ed{
+  background:var(--ink);color:var(--paper);
+}
+.pkg-card-ed.featured-ed:hover{background:rgba(17,16,9,.92);}
+
+.pkg-badge-ed{
+  font-family:'IBM Plex Mono',monospace;
+  font-size:11px;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--accent);margin-bottom:20px;
+  display:block;
+}
+.pkg-card-ed.featured-ed .pkg-badge-ed{color:rgba(245,240,232,.7);}
+.pkg-name-ed{
+  font-family:'Libre Baskerville',serif;
+  font-size:28px;font-weight:400;font-style:italic;
+  margin-bottom:8px;
+}
+.pkg-desc-ed{
+  font-size:15px;color:var(--ink-light);
+  margin-bottom:32px;line-height:1.65;
+}
+.pkg-card-ed.featured-ed .pkg-desc-ed{color:rgba(245,240,232,.65);}
+.pkg-price-ed{margin-bottom:32px;padding-bottom:32px;border-bottom:1px solid var(--rule);}
+.pkg-card-ed.featured-ed .pkg-price-ed{border-bottom-color:rgba(245,240,232,.15);}
+.pkg-amount-ed{
+  font-family:'Libre Baskerville',serif;
+  font-size:52px;font-weight:400;line-height:1;
+}
+.pkg-period-ed{
+  font-family:'IBM Plex Mono',monospace;
+  font-size:12px;color:var(--ink-faint);
+  letter-spacing:.1em;margin-top:4px;
+}
+.pkg-card-ed.featured-ed .pkg-period-ed{color:rgba(245,240,232,.5);}
+.pkg-features-ed{list-style:none;margin-bottom:36px;}
+.pkg-features-ed li{
+  display:flex;gap:12px;align-items:flex-start;
+  font-size:15px;color:var(--ink-light);
+  padding:11px 0;border-bottom:1px solid var(--rule);
+  line-height:1.5;
+}
+.pkg-card-ed.featured-ed .pkg-features-ed li{
+  color:rgba(245,240,232,.7);
+  border-bottom-color:rgba(245,240,232,.08);
+}
+.pkg-features-ed li::before{
+  content:'—';color:var(--ink-faint);flex-shrink:0;font-size:13px;
+}
+.pkg-card-ed.featured-ed .pkg-features-ed li::before{color:rgba(245,240,232,.3);}
+.pkg-features-ed li.off{opacity:.35;}
+.pkg-cta-ed{
+  display:block;text-align:center;
+  padding:16px 24px;font-family:'IBM Plex Mono',monospace;
+  font-size:12px;letter-spacing:.15em;text-transform:uppercase;
+  text-decoration:none;transition:all .25s;cursor:none;
+  border:1px solid var(--rule-strong);
+  color:var(--ink);
+}
+.pkg-cta-ed:hover{background:var(--ink);color:var(--paper);}
+.pkg-card-ed.featured-ed .pkg-cta-ed{
+  background:var(--paper);color:var(--ink);border-color:var(--paper);
+}
+.pkg-card-ed.featured-ed .pkg-cta-ed:hover{background:rgba(245,240,232,.85);}
+
+/* SEO SECTION */
+.seo-editorial{
+  background:var(--ink);color:var(--paper);
+  padding:100px 52px;
+}
+.seo-grid-ed{
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:100px;align-items:start;
+}
+.seo-left-ed h2{
+  font-family:'Libre Baskerville',serif;
+  font-size:clamp(28px,3.5vw,46px);
+  font-weight:400;line-height:1.1;
+  margin-bottom:24px;color:var(--paper);
+}
+.seo-left-ed h2 em{font-style:italic;color:rgba(245,240,232,.9);}
+.seo-left-ed p{
+  font-size:16px;color:rgba(245,240,232,.55);
+  line-height:1.8;margin-bottom:14px;
+}
+.seo-left-ed p strong{color:var(--paper);font-weight:400;}
+.seo-list-ed{display:flex;flex-direction:column;gap:0;}
+.seo-item-ed{
+  padding:24px 0;
+  border-bottom:1px solid rgba(245,240,232,.08);
+  transition:all .25s;
+}
+.seo-item-ed:hover{padding-left:12px;}
+.seo-item-ed h4{
+  font-size:17px;font-weight:400;
+  color:var(--paper);margin-bottom:8px;
+}
+.seo-item-ed p{
+  font-size:15px;color:rgba(245,240,232,.45);
+  line-height:1.7;margin:0;
+}
+
+/* NOT FOR EVERYONE */
+.not-editorial{
+  padding:80px 52px;
+  display:grid;grid-template-columns:1fr 1fr 1fr;
+  gap:0;
+  border-top:1px solid var(--rule-strong);
+  border-bottom:1px solid var(--rule-strong);
+  background:var(--paper);
+}
+.not-ed-title{
+  font-family:'Libre Baskerville',serif;
+  font-size:clamp(24px,3vw,38px);
+  font-weight:400;font-style:italic;
+  line-height:1.1;
+  padding-right:60px;
+  border-right:1px solid var(--rule);
+}
+.not-ed-title em{font-style:italic;color:var(--accent);}
+.not-list-ed,.for-list-ed{
+  padding:0 48px;display:flex;flex-direction:column;gap:0;
+}
+.not-list-ed{border-right:1px solid var(--rule);}
+.not-ed-col-label{
+  font-family:'IBM Plex Mono',monospace;
+  font-size:11px;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--ink-faint);margin-bottom:20px;
+}
+.not-ed-item,.for-ed-item{
+  font-size:16px;color:var(--ink-light);
+  padding:13px 0;border-bottom:1px solid var(--rule);
+  display:flex;gap:10px;align-items:flex-start;line-height:1.5;
+}
+.not-ed-item::before{content:'—';color:var(--ink-faint);flex-shrink:0;}
+.for-ed-item{color:var(--ink);}
+.for-ed-item::before{content:'↗';color:var(--accent);flex-shrink:0;font-size:13px;}
+
+/* FINAL CTA */
+.cta-editorial{
+  background:var(--paper);
+  padding:160px 52px;
+  position:relative;overflow:hidden;
+}
+.cta-editorial::before{
+  content:'';position:absolute;
+  top:0;left:0;right:0;height:3px;
+  background:var(--accent);
+}
+.cta-editorial-inner{max-width:100%;}
+.cta-h2-ed{
+  font-family:'Libre Baskerville',serif;
+  font-size:clamp(56px,9vw,128px);
+  font-weight:400;line-height:.9;
+  letter-spacing:-.02em;margin-bottom:60px;
+}
+.cta-h2-ed em{font-style:italic;color:var(--accent);}
+.cta-h2-ed .outline-ed{
+  -webkit-text-stroke:2px var(--ink);
+  color:transparent;
+  opacity:.3;
+}
+.cta-h2-ed .indent{
+  display:block;
+  padding-left:clamp(60px,12vw,180px);
+}
+.cta-body-ed{
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:80px;align-items:start;
+}
+.cta-left-ed p{
+  font-size:17px;color:var(--ink-light);
+  line-height:1.8;max-width:480px;
+}
+.cta-left-ed p strong{color:var(--ink);font-weight:500;}
+.cta-right-ed{}
+.audit-form-ed{
+  display:flex;flex-direction:column;gap:2px;
+  max-width:440px;
+}
+.audit-input-ed{
+  background:transparent;
+  border:1px solid var(--rule-strong);
+  border-bottom:none;
+  padding:18px 20px;
+  color:var(--ink);font-family:'DM Sans',sans-serif;
+  font-size:16px;outline:none;transition:border-color .3s;
+}
+.audit-input-ed::placeholder{color:var(--ink-faint);}
+.audit-input-ed:focus{border-color:var(--accent);}
+.audit-btn-ed{
+  background:var(--accent);color:var(--paper);
+  border:none;padding:20px 24px;
+  font-family:'IBM Plex Mono',monospace;
+  font-size:13px;letter-spacing:.15em;text-transform:uppercase;
+  cursor:none;transition:background .3s;
+  text-align:center;
+}
+.audit-btn-ed:hover{background:var(--ink);}
+.audit-note-ed{
+  margin-top:14px;font-family:'IBM Plex Mono',monospace;
+  font-size:12px;color:var(--ink-faint);letter-spacing:.1em;
+}
+
+/* CLOSING — warm accent background */
+.closing-editorial{
+  background:var(--accent);
+  padding:64px 52px;
+  display:flex;justify-content:space-between;align-items:center;
+}
+.closing-text{
+  font-family:'Libre Baskerville',serif;
+  font-size:clamp(20px,2.8vw,36px);
+  font-weight:400;font-style:italic;
+  color:var(--paper);line-height:1.3;
+}
+.closing-text .non-italic{font-style:normal;opacity:.8;}
+.closing-arrow{
+  font-size:56px;color:rgba(245,240,232,.35);
+  font-family:'Libre Baskerville',serif;
+}
+
+/* FOOTER */
+footer{
+  background:var(--paper);
+  padding:48px 52px;
+  display:grid;grid-template-columns:1fr auto 1fr;
+  gap:40px;align-items:center;
+  border-top:1px solid var(--rule-strong);
+}
+.foot-logo-ed{
+  font-family:'IBM Plex Mono',monospace;
+  font-size:17px;letter-spacing:.08em;
+  color:var(--ink);
+}
+.foot-tagline-ed{
+  font-size:13px;color:var(--ink-faint);
+  margin-top:4px;letter-spacing:.06em;
+  font-family:'IBM Plex Mono',monospace;
+}
+.foot-nav-ed{
+  display:flex;gap:32px;list-style:none;justify-content:center;
+}
+.foot-nav-ed a{
+  font-family:'IBM Plex Mono',monospace;
+  font-size:12px;color:var(--ink-light);
+  text-decoration:none;letter-spacing:.1em;
+  transition:color .2s;text-transform:uppercase;
+}
+.foot-nav-ed a:hover{color:var(--ink);}
+.foot-copy-ed{
+  font-family:'IBM Plex Mono',monospace;
+  font-size:12px;color:var(--ink-faint);
+  letter-spacing:.06em;text-align:right;
+  line-height:1.7;
+}
+
+/* ANIMATIONS */
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .9s ease,transform .9s ease;}
+.reveal.visible{opacity:1;transform:translateY(0);}
+.reveal-delay-1{transition-delay:.12s;}
+.reveal-delay-2{transition-delay:.24s;}
+.reveal-delay-3{transition-delay:.36s;}
+
+/* ABOUT / OUR STORY SECTION */
+.about-editorial{background:var(--paper);}
+.about-grid{
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:100px;align-items:start;
+}
+.about-left h2{
+  font-family:'Libre Baskerville',serif;
+  font-size:clamp(32px,4vw,52px);
+  font-weight:400;line-height:1.1;
+  margin-bottom:32px;letter-spacing:-.01em;
+}
+.about-left h2 em{font-style:italic;color:var(--accent);}
+.about-left p{
+  font-size:16px;color:var(--ink-light);
+  line-height:1.85;margin-bottom:20px;
+}
+.about-left p strong{color:var(--ink);font-weight:500;}
+.about-closing{
+  margin-top:40px;
+  padding:28px 0;
+  border-top:2px solid var(--accent);
+}
+.about-closing p{
+  font-family:'Libre Baskerville',serif;
+  font-size:18px;font-style:italic;
+  color:var(--ink);line-height:1.55;margin:0;
+}
+.about-right{display:flex;flex-direction:column;gap:0;}
+.about-promise{
+  padding:28px 0;
+  border-bottom:1px solid var(--rule);
+  transition:all .25s;
+}
+.about-promise:first-child{border-top:1px solid var(--rule);}
+.about-promise:hover{padding-left:10px;}
+.about-promise h4{
+  font-family:'Libre Baskerville',serif;
+  font-size:18px;font-weight:400;
+  margin-bottom:10px;
+}
+.about-promise h4 em{font-style:italic;color:var(--accent);}
+.about-promise p{
+  font-size:15px;color:var(--ink-light);
+  line-height:1.75;margin:0;
+}
+.about-promise p strong{color:var(--ink);font-weight:400;}
+@media(max-width:1024px){
+  .about-grid{grid-template-columns:1fr;gap:56px;}
+}
+@media(max-width:768px){
+  .about-promise{padding:24px 0;}
+  .about-promise:hover{padding-left:0;}
+}
+
+/* =============================================
+   MOBILE HAMBURGER MENU
+============================================= */
+.nav-hamburger{
+  display:none;
+  flex-direction:column;gap:5px;
+  cursor:pointer;padding:4px;background:none;border:none;
+}
+.nav-hamburger span{
+  display:block;width:24px;height:1px;
+  background:var(--ink);transition:all .3s ease;
+}
+.nav-hamburger.open span:nth-child(1){transform:translateY(6px) rotate(45deg);}
+.nav-hamburger.open span:nth-child(2){opacity:0;}
+.nav-hamburger.open span:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
+
+.mobile-menu{
+  display:none;
+  position:fixed;inset:0;
+  background:var(--paper);
+  z-index:190;
+  flex-direction:column;
+  justify-content:center;
+  align-items:flex-start;
+  padding:100px 40px 60px;
+  gap:0;
+  border-top:3px solid var(--accent);
+}
+.mobile-menu.open{display:flex;}
+.mobile-menu a{
+  font-family:'Libre Baskerville',serif;
+  font-size:clamp(28px,8vw,48px);
+  font-weight:400;font-style:italic;
+  color:var(--ink);text-decoration:none;
+  padding:16px 0;
+  border-bottom:1px solid var(--rule);
+  width:100%;
+  display:flex;justify-content:space-between;align-items:center;
+  transition:color .2s;
+}
+.mobile-menu a:hover{color:var(--accent);}
+.mobile-menu a::after{content:'↗';font-style:normal;font-size:18px;color:var(--accent);opacity:.5;}
+.mobile-menu-cta{
+  margin-top:40px;
+  font-family:'IBM Plex Mono',monospace;
+  font-size:13px;letter-spacing:.15em;text-transform:uppercase;
+  color:var(--accent);background:none;border-bottom:1px solid var(--accent);
+  padding-bottom:2px;text-decoration:none;
+}
+
+/* =============================================
+   TABLET — max 1024px
+============================================= */
+@media(max-width:1024px){
+  nav{padding:20px 32px;}
+
+  .hero-top{padding:100px 32px 48px;grid-template-columns:1fr;}
+  .hero-meta{padding:32px;grid-template-columns:1fr;border-top:1px solid var(--rule-strong);}
+  .hero-meta-item{padding:20px 0;border-right:none;border-bottom:1px solid var(--rule);}
+  .hero-meta-item:last-child{border-bottom:none;}
+  .hero-headline .shift-right{padding-left:clamp(40px,8vw,120px);}
+  .hero-headline .shift-more{padding-left:clamp(80px,15vw,200px);}
+
+  .editorial-section{padding:72px 32px;}
+  .editorial-intro{grid-template-columns:120px 1fr;gap:32px;}
+
+  .pains-grid{grid-template-columns:1fr;}
+  .pain-editorial{border-right:none;border-bottom:1px solid var(--rule);}
+  .pain-editorial:last-child{border-bottom:none;}
+
+  .reframe-editorial{padding:80px 32px;}
+
+  .stats-editorial{grid-template-columns:repeat(2,1fr);}
+  .stat-ed:nth-child(2){border-right:none;}
+  .stat-ed:nth-child(3){border-top:1px solid var(--rule);}
+  .stat-ed:nth-child(4){border-right:none;border-top:1px solid var(--rule);}
+
+  .how-header{grid-template-columns:1fr;gap:24px;margin-bottom:48px;}
+  .step-editorial{grid-template-columns:56px 1fr;gap:0;}
+  .step-ed-right{display:none;}
+
+  .what-grid-ed{grid-template-columns:1fr;gap:56px;}
+
+  .system-grid{grid-template-columns:1fr;gap:56px;}
+
+  .conf-header{grid-template-columns:1fr;gap:20px;margin-bottom:48px;}
+  .conf-row{grid-template-columns:120px 1fr;gap:0;}
+  .conf-date-ed{display:none;}
+  .sprint-editorial{grid-template-columns:1fr;gap:32px;text-align:center;}
+  .sprint-ed-price{text-align:center;}
+
+  .cases-header{grid-template-columns:1fr;gap:20px;margin-bottom:48px;}
+  .case-top-bar{padding:24px 32px;flex-direction:column;align-items:flex-start;grid-template-columns:1fr;}
+  .case-results-ed{gap:24px;flex-wrap:wrap;}
+  .case-title-ed{padding:32px 32px 0;}
+  .case-meta-ed{padding:12px 32px 28px;gap:16px;}
+  .case-body-ed{grid-template-columns:1fr;}
+  .case-story-ed{border-right:none;border-bottom:1px solid var(--rule);padding:32px;}
+  .case-outcomes-ed{padding:32px;}
+
+  .pkg-header-ed{grid-template-columns:1fr;gap:20px;margin-bottom:48px;}
+  .pkg-grid-ed{grid-template-columns:1fr;}
+  .pkg-card-ed{border-right:none;border-bottom:1px solid var(--rule);}
+  .pkg-card-ed:last-child{border-bottom:none;}
+
+  .seo-grid-ed{grid-template-columns:1fr;gap:48px;}
+
+  .not-editorial{grid-template-columns:1fr;padding:60px 32px;gap:40px;}
+  .not-ed-title{padding-right:0;border-right:none;border-bottom:1px solid var(--rule);padding-bottom:32px;}
+  .not-list-ed,.for-list-ed{padding:0;border-right:none;}
+
+  .cta-editorial{padding:100px 32px;}
+  .cta-h2-ed .indent{padding-left:clamp(32px,6vw,100px);}
+  .cta-body-ed{grid-template-columns:1fr;gap:48px;}
+  .audit-form-ed{max-width:100%;}
+
+  .closing-editorial{flex-direction:column;gap:24px;align-items:flex-start;padding:48px 32px;}
+
+  footer{grid-template-columns:1fr 1fr;gap:32px;padding:48px 32px;}
+  .foot-right{grid-column:1/-1;text-align:left;}
+}
+
+/* =============================================
+   MOBILE — max 768px
+============================================= */
+@media(max-width:768px){
+
+  /* Hide custom cursor on touch */
+  #cur,#cur-ring{display:none;}
+  body{cursor:auto;}
+
+  /* Nav — show hamburger */
+  nav{padding:18px 24px;}
+  .nav-sections{display:none;}
+  .nav-cta-link{display:none;}
+  .nav-hamburger{display:flex;}
+
+  /* Hero */
+  .hero-top{padding:88px 24px 40px;}
+  .hero-headline{font-size:clamp(52px,13vw,80px);}
+  .hero-headline .shift-right{padding-left:32px;}
+  .hero-headline .shift-more{padding-left:64px;}
+  .hero-meta{padding:24px;}
+  .hero-meta-item{padding:18px 0;}
+  .scroll-cta{display:none;}
+
+  /* Marquee */
+  .trusted-label{min-width:100px;padding:0 16px;font-size:9px;letter-spacing:.15em;}
+  .trusted-co{font-size:11px;}
+  .trusted-item{padding:0 20px;}
+
+  /* Sections */
+  .editorial-section{padding:56px 24px;}
+  .editorial-intro{grid-template-columns:1fr;gap:24px;}
+  .editorial-label-vert{writing-mode:horizontal-tb;transform:none;margin-bottom:8px;}
+
+  /* Pains */
+  .pain-editorial{padding:32px 24px;}
+  .pain-roman{font-size:56px;margin-bottom:16px;}
+
+  /* Reframe */
+  .reframe-editorial{padding:60px 24px;}
+  .reframe-editorial::before{font-size:200px;}
+
+  /* Stats */
+  .stats-editorial{grid-template-columns:1fr 1fr;}
+  .stat-ed{padding:36px 24px;}
+  .stat-ed:nth-child(1){border-right:1px solid var(--rule);}
+  .stat-ed:nth-child(2){border-right:none;}
+  .stat-ed:nth-child(3){border-right:1px solid var(--rule);border-top:1px solid var(--rule);}
+  .stat-ed:nth-child(4){border-right:none;border-top:1px solid var(--rule);}
+
+  /* Steps */
+  .step-editorial{
+    grid-template-columns:1fr;gap:0;
+    padding:32px 0;
+  }
+  .step-ed-num{
+    font-size:28px;padding-right:0;
+    margin-bottom:12px;
+  }
+  .step-ed-right{display:none;}
+
+  /* Services */
+  .service-ed{padding:20px 0;}
+  .service-ed:hover{padding-left:0;}
+
+  /* System */
+  .system-editorial{padding:56px 24px;}
+  .vs-row{grid-template-columns:1fr;}
+  .vs-cell{border-right:none;padding-right:0;}
+  .vs-cell.good{
+    padding-left:0;
+    border-top:1px solid rgba(245,240,232,.06);
+  }
+  .vs-row-header{display:none;}
+
+  /* Conferences */
+  .conf-row{
+    grid-template-columns:1fr;gap:8px;
+    padding:28px 0;
+  }
+  .conf-region-ed{margin-bottom:4px;}
+  .conf-date-ed{display:none;}
+  .sprint-editorial{padding:36px 24px;}
+
+  /* Cases */
+  .case-top-bar{padding:20px 24px;}
+  .case-results-ed{gap:20px;}
+  .result-ed-num{font-size:22px;}
+  .case-title-ed{
+    font-size:clamp(24px,6vw,36px);
+    padding:28px 24px 0;
+  }
+  .case-meta-ed{padding:12px 24px 24px;gap:12px;flex-direction:column;}
+  .case-story-ed{padding:28px 24px;}
+  .case-outcomes-ed{padding:28px 24px;}
+  .outcome-ed{flex-direction:column;gap:4px;align-items:flex-start;}
+  .outcome-ed-value{text-align:left;max-width:100%;}
+
+  /* Packages */
+  .pkg-card-ed{padding:36px 24px;}
+
+  /* SEO */
+  .seo-editorial{padding:56px 24px;}
+
+  /* Not for everyone */
+  .not-editorial{padding:48px 24px;gap:32px;}
+
+  /* CTA */
+  .cta-editorial{padding:72px 24px;}
+  .cta-h2-ed{font-size:clamp(44px,11vw,72px);margin-bottom:40px;}
+  .cta-h2-ed .indent{padding-left:24px;}
+  .cta-h2-ed .outline-ed{-webkit-text-stroke:1px var(--ink);}
+
+  /* Closing */
+  .closing-editorial{padding:40px 24px;}
+
+  /* Footer */
+  footer{grid-template-columns:1fr;padding:40px 24px;gap:24px;}
+  .foot-nav-ed{display:none;}
+  .foot-right{text-align:left;}
+
+  /* pkg intro */
+  .pkg-intro-ed{font-size:15px;}
+}
+
+/* =============================================
+   SMALL MOBILE — max 480px
+============================================= */
+@media(max-width:480px){
+  .hero-headline{font-size:clamp(38px,10vw,56px);}
+  .hero-headline .shift-right{padding-left:16px;}
+  .hero-headline .shift-more{padding-left:32px;}
+
+  .editorial-big-text{font-size:clamp(24px,7vw,36px);}
+
+  .reframe-q{font-size:clamp(22px,6vw,32px);}
+
+  .stats-editorial{grid-template-columns:1fr;}
+  .stat-ed{border-right:none !important;border-top:1px solid var(--rule);}
+  .stat-ed:first-child{border-top:none;}
+
+  .case-results-ed{flex-wrap:wrap;gap:16px;}
+  .result-ed{min-width:calc(50% - 8px);}
+
+  .sprint-price-num{font-size:44px;}
+
+  .cta-h2-ed{font-size:clamp(38px,10vw,56px);}
+  .cta-h2-ed .indent{padding-left:0;}
+}
+</style>
+</head>
+<body>
+
+<div id="cur"></div>
+<div id="cur-ring"></div>
+
+<!-- NAV -->
+<nav id="nav">
+  <a href="#" class="nav-logo">BOOMZAI</a>
+  <ul class="nav-sections">
+    <li><a href="#problem"><span class="roman">II.</span> Problem</a></li>
+    <li><a href="#how"><span class="roman">III.</span> Process</a></li>
+    <li><a href="#cases"><span class="roman">IV.</span> Results</a></li>
+    <li><a href="#packages"><span class="roman">V.</span> Packages</a></li>
+    <li><a href="#about"><span class="roman">VI.</span> About</a></li>
+  </ul>
+  <a href="#cta" class="nav-cta-link">Free Audit ↗</a>
+  <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- MOBILE MENU OVERLAY -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#problem" class="mobile-menu-item">The Problem</a>
+  <a href="#how" class="mobile-menu-item">Process</a>
+  <a href="#cases" class="mobile-menu-item">Results</a>
+  <a href="#conferences" class="mobile-menu-item">Conferences</a>
+  <a href="#packages" class="mobile-menu-item">Packages</a>
+  <a href="#about" class="mobile-menu-item">About</a>
+  <a href="#cta" class="mobile-menu-cta">Get Free Audit ↗</a>
+</div>
+
+<!-- =================== HERO =================== -->
+<section class="hero" id="hero">
+  <div class="hero-top">
+    <div class="section-roman"><span class="num">I.</span> Executive Personal Branding — Global</div>
+    <div></div>
+
+    <h1 class="hero-headline">
+      We make <em class="italic-word">you</em>
+      <span class="shift-right">impossible</span>
+      <span class="shift-more"><span class="outline-word">to ignore.</span></span>
+    </h1>
+  </div>
+
+  <div class="hero-meta">
+    <div class="hero-meta-item">
+      <div class="meta-label">The Problem</div>
+      <div class="meta-value">If you're good at what you do — but people don't <strong>see it, hear it, or remember it</strong> — you don't have a skill problem.</div>
+    </div>
+    <div class="hero-meta-item">
+      <div class="meta-label">The Truth</div>
+      <div class="meta-value"><strong>You have a visibility problem.</strong> The deals, boards, and stages go to people who are louder, clearer, and more consistent. Not better. Just more visible.</div>
+    </div>
+    <div class="hero-meta-item">
+      <div class="meta-label">The Fix</div>
+      <div class="meta-value">We build the personal brands of executives and professionals who are <strong>tired of being overlooked.</strong></div>
+    </div>
+  </div>
+
+  <div class="scroll-cta">Scroll to discover</div>
+</section>
+
+<!-- TRUSTED BY BANNER — industry-focused, inspired by uploaded visual -->
+<div class="trusted-banner">
+  <div class="trusted-label">Trusted by Execs at</div>
+  <div class="trusted-track-wrap">
+    <div class="trusted-track">
+
+      <div class="trusted-item"><span class="trusted-co">Goldman Sachs</span><span class="trusted-cat">FINANCE</span></div>
+      <div class="trusted-sep">|</div>
+      <div class="trusted-item"><span class="trusted-co">McKinsey</span><span class="trusted-cat">CONSULTING</span></div>
+      <div class="trusted-sep">|</div>
+      <div class="trusted-item"><span class="trusted-co">TikTok</span><span class="trusted-cat">TECH</span></div>
+      <div class="trusted-sep">|</div>
+      <div class="trusted-item"><span class="trusted-co">OpenAI</span><span class="trusted-cat">AI</span></div>
+      <div class="trusted-sep">|</div>
+      <div class="trusted-item"><span class="trusted-co">Temasek</span><span class="trusted-cat">INVESTMENT</span></div>
+      <div class="trusted-sep">|</div>
+      <div class="trusted-item"><span class="trusted-co">Unilever</span><span class="trusted-cat">FMCG</span></div>
+      <div class="trusted-sep">|</div>
+      <div class="trusted-item"><span class="trusted-co">Maersk</span><span class="trusted-cat">LOGISTICS</span></div>
+      <div class="trusted-sep">|</div>
+      <div class="trusted-item"><span class="trusted-co">Saint Laurent</span><span class="trusted-cat">LUXURY</span></div>
+      <div class="trusted-sep">|</div>
+
+      <!-- duplicate for seamless loop -->
+      <div class="trusted-item"><span class="trusted-co">Goldman Sachs</span><span class="trusted-cat">FINANCE</span></div>
+      <div class="trusted-sep">|</div>
+      <div class="trusted-item"><span class="trusted-co">McKinsey</span><span class="trusted-cat">CONSULTING</span></div>
+      <div class="trusted-sep">|</div>
+      <div class="trusted-item"><span class="trusted-co">TikTok</span><span class="trusted-cat">TECH</span></div>
+      <div class="trusted-sep">|</div>
+      <div class="trusted-item"><span class="trusted-co">OpenAI</span><span class="trusted-cat">AI</span></div>
+      <div class="trusted-sep">|</div>
+      <div class="trusted-item"><span class="trusted-co">Temasek</span><span class="trusted-cat">INVESTMENT</span></div>
+      <div class="trusted-sep">|</div>
+      <div class="trusted-item"><span class="trusted-co">Unilever</span><span class="trusted-cat">FMCG</span></div>
+      <div class="trusted-sep">|</div>
+      <div class="trusted-item"><span class="trusted-co">Maersk</span><span class="trusted-cat">LOGISTICS</span></div>
+      <div class="trusted-sep">|</div>
+      <div class="trusted-item"><span class="trusted-co">Saint Laurent</span><span class="trusted-cat">LUXURY</span></div>
+      <div class="trusted-sep">|</div>
+
+    </div>
+  </div>
+</div>
+
+<!-- PROBLEM -->
+<section class="editorial-section problem-editorial reveal" id="problem">
+  <div class="editorial-intro">
+    <div class="editorial-label-vert">II. The Real Problem</div>
+    <div>
+      <h2 class="editorial-big-text">You don't have a content problem. You don't have a LinkedIn problem. You don't even have a time problem.<br><br><em>You have a positioning problem.</em></h2>
+    </div>
+  </div>
+  <div class="pains-grid">
+    <div class="pain-editorial">
+      <div class="pain-roman">I</div>
+      <div class="pain-title-ed">The Google Problem</div>
+      <div class="pain-desc-ed">Before every important meeting, someone searches your name. What they find — or don't find — decides the outcome before you walk in the room.</div>
+    </div>
+    <div class="pain-editorial">
+      <div class="pain-roman">II</div>
+      <div class="pain-title-ed">The LinkedIn Graveyard</div>
+      <div class="pain-desc-ed">A job title and a profile photo isn't a brand. It's a tombstone. Your last post was months ago. Your competitors post every single week.</div>
+    </div>
+    <div class="pain-editorial">
+      <div class="pain-roman">III</div>
+      <div class="pain-title-ed">The Conference Fade</div>
+      <div class="pain-desc-ed">You attend, network, collect cards. Everyone forgets you existed within 72 hours. All that investment. Zero residual leverage.</div>
+    </div>
+  </div>
+</section>
+
+<!-- REFRAME -->
+<div class="reframe-editorial reveal">
+  <p class="reframe-q">"We don't ask <span class="non-italic">what should we post today.</span> We ask what the market should believe about you <span class="non-italic">six months from now.</span> Then we build backwards."</p>
+  <p class="reframe-body">That's not content management. <strong>That's positioning strategy.</strong> And it's the difference between being seen and being sought.</p>
+</div>
+
+<!-- STATS -->
+<div class="stats-editorial reveal">
+  <div class="stat-ed">
+    <div class="stat-ed-num stat-long">10×</div>
+    <div class="stat-ed-label">Average profile view increase<br>in 60 days</div>
+  </div>
+  <div class="stat-ed">
+    <div class="stat-ed-num stat-long">30 min</div>
+    <div class="stat-ed-label">Your monthly<br>time investment</div>
+  </div>
+  <div class="stat-ed">
+    <div class="stat-ed-num stat-long">3 weeks</div>
+    <div class="stat-ed-label">Content from<br>one conference</div>
+  </div>
+  <div class="stat-ed">
+    <div class="stat-ed-num stat-long">100%</div>
+    <div class="stat-ed-label">Done for you —<br>we handle everything</div>
+  </div>
+</div>
+
+<!-- HOW IT WORKS -->
+<section class="editorial-section how-editorial reveal" id="how">
+  <div class="section-roman"><span class="num">III.</span> The Process</div>
+  <div class="how-header">
+    <h2 class="how-h2">Simple for you.<br><em>Powerful</em> for your reputation.</h2>
+    <p class="how-intro-text">Once a month, 30 minutes of your time. We handle everything else — drafting, approvals, posting, engagement. <strong>You approve. We execute. Results compound.</strong></p>
+  </div>
+  <div class="steps-editorial">
+    <div class="step-editorial">
+      <div class="step-ed-num">01</div>
+      <div class="step-ed-left">
+        <h3>Visibility Audit</h3>
+        <p>We analyze your resume, LinkedIn, Google presence and industry footprint. In <strong>24 hours</strong> you get a clear report showing exactly what's costing you opportunities — and what to fix first.</p>
+      </div>
+      <div class="step-ed-right">
+        <div class="step-detail-ed">Resume strength assessment</div>
+        <div class="step-detail-ed">LinkedIn profile score</div>
+        <div class="step-detail-ed">Google presence check</div>
+        <div class="step-detail-ed">Competitor visibility gap analysis</div>
+      </div>
+    </div>
+    <div class="step-editorial">
+      <div class="step-ed-num">02</div>
+      <div class="step-ed-left">
+        <h3>Monthly Interview</h3>
+        <p>A short monthly video interview — five questions, 30 minutes. <strong>30 minutes of your time becomes 3 weeks of powerful content</strong> that positions you as the authority in your field. We write. You approve. We post.</p>
+      </div>
+      <div class="step-ed-right">
+        <div class="step-detail-ed">Structured video interviews</div>
+        <div class="step-detail-ed">Industry news hooks prepared for you</div>
+        <div class="step-detail-ed">Your voice, your stories, your opinions</div>
+        <div class="step-detail-ed">Client approval portal — one click</div>
+      </div>
+    </div>
+    <div class="step-editorial">
+      <div class="step-ed-num">03</div>
+      <div class="step-ed-left">
+        <h3>Watch The World Find You</h3>
+        <p>Deals arrive. Invitations appear. People reference your posts before meetings. <strong>Opportunities come inbound</strong> from people who found you, read you, and decided they needed to meet you.</p>
+      </div>
+      <div class="step-ed-right">
+        <div class="step-detail-ed">Monthly performance reports with hard data</div>
+        <div class="step-detail-ed">Engagement management included</div>
+        <div class="step-detail-ed">Conference sprints on demand</div>
+        <div class="step-detail-ed">Media features &amp; speaking opportunities</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT WE DO -->
+<section class="editorial-section what-editorial reveal">
+  <div class="what-grid-ed">
+    <div class="what-left-ed">
+      <div class="section-roman"><span class="num">—</span> What We Actually Do</div>
+      <h2>We don't manage<br>your LinkedIn.<br><em>We build your market signal.</em></h2>
+      <p>We build your presence so people recognize your name, understand what you stand for, and associate you with authority — <strong>before you've even spoken to them.</strong></p>
+      <p>Every piece of content is engineered to move your market perception in one deliberate direction. Not noise. A signal.</p>
+      <div class="signal-block">
+        <p>"Right now, you're either building visibility or being invisible. There is no in-between."</p>
+      </div>
+    </div>
+    <div class="services-ed">
+      <div class="service-ed">
+        <div class="service-ed-num">01</div>
+        <div class="service-ed-content">
+          <h4>Executive Visibility Audit</h4>
+          <p>Full analysis of your resume, LinkedIn, Google presence and industry footprint. Delivered in 24 hours. Free.</p>
+        </div>
+      </div>
+      <div class="service-ed">
+        <div class="service-ed-num">02</div>
+        <div class="service-ed-content">
+          <h4>LinkedIn Profile Transformation</h4>
+          <p>Headline, About section, Featured content — rewritten for international decision-makers.</p>
+        </div>
+      </div>
+      <div class="service-ed">
+        <div class="service-ed-num">03</div>
+        <div class="service-ed-content">
+          <h4>Ongoing Content Engine</h4>
+          <p>Monthly interview extraction, drafting, your approval, we post. Consistent authority content — completely hands-free.</p>
+        </div>
+      </div>
+      <div class="service-ed">
+        <div class="service-ed-num">04</div>
+        <div class="service-ed-content">
+          <h4>Boomzai Event Content Package</h4>
+          <p>Pre-event positioning, live coverage strategy, post-event content explosion. One conference = 3 weeks of content.</p>
+        </div>
+      </div>
+      <div class="service-ed">
+        <div class="service-ed-num">05</div>
+        <div class="service-ed-content">
+          <h4>SEO & LLM Visibility</h4>
+          <p>We optimize your content so you rank on Google and get cited by ChatGPT, Perplexity, and Claude when asked about your industry.</p>
+        </div>
+      </div>
+      <div class="service-ed">
+        <div class="service-ed-num">06</div>
+        <div class="service-ed-content">
+          <h4>Executive PR & Community</h4>
+          <p>Media pitching, speaking opportunity research, community management. Full reputation architecture.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SYSTEM -->
+<section class="system-editorial reveal">
+  <div class="system-grid">
+    <div class="system-left">
+      <div class="section-roman" style="color:rgba(245,240,232,.5);"><span class="num" style="border-color:rgba(92,107,90,.4);color:rgba(92,107,90,.9);">—</span> Our Philosophy</div>
+      <h2><span class="non-italic">This is not a content agency.</span><br><em style="font-style:italic;">We think in systems,</em> <span class="non-italic">not posts.</span></h2>
+      <p>Most agencies ask <strong>"what should we publish today?"</strong> We ask what the market needs to believe about you — then build backwards from that answer.</p>
+      <p>Small number of clients. High-touch execution. Ruthless focus. <strong>If it doesn't move your market perception, we don't do it.</strong></p>
+    </div>
+    <div>
+      <div class="vs-table">
+        <div class="vs-row vs-row-header">
+          <div class="vs-col-label">What this is not</div>
+          <div class="vs-col-label good">What this is</div>
+        </div>
+        <div class="vs-row">
+          <div class="vs-cell">Ghostwriting fluff nobody reads</div>
+          <div class="vs-cell good">Strategy built backwards from your 6-month goal</div>
+        </div>
+        <div class="vs-row">
+          <div class="vs-cell">Random posting without direction</div>
+          <div class="vs-cell good">Content that deliberately moves market perception</div>
+        </div>
+        <div class="vs-row">
+          <div class="vs-cell">Chasing trends and viral moments</div>
+          <div class="vs-cell good">Your authentic voice — extracted and amplified</div>
+        </div>
+        <div class="vs-row">
+          <div class="vs-cell">Vanity metrics and follower counts</div>
+          <div class="vs-cell good">Measurable outcomes: deals, boards, speaking stages</div>
+        </div>
+        <div class="vs-row">
+          <div class="vs-cell">Generic templates for every client</div>
+          <div class="vs-cell good">A system that compounds over time — like interest</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONFERENCES -->
+<section class="editorial-section conf-editorial reveal" id="conferences">
+  <div class="section-roman"><span class="num">—</span> The Boomzai Event Content Package</div>
+  <div class="conf-header">
+    <h2 class="conf-h2">Your industry is gathering.<br><em>Are you the voice they remember?</em></h2>
+    <p class="conf-intro">Most executives attend, take one photo, let all momentum die within 72 hours. We turn every conference into 3 weeks of high-credibility content that keeps your name circulating long after the event ends. <strong>$499 per event. Standalone or add-on.</strong></p>
+  </div>
+  <div class="conf-list">
+    <div class="conf-row">
+      <div class="conf-region-ed">Asia Pacific</div>
+      <div class="conf-info">
+        <h3>Singapore FinTech Festival</h3>
+        <p>The world's largest fintech event — 60,000+ attendees from 100+ countries. Where investors, regulators and founders converge on the future of finance.</p>
+        <div class="conf-tags-ed"><span class="conf-tag-ed">Finance</span><span class="conf-tag-ed">Fintech</span><span class="conf-tag-ed">Investment</span></div>
+      </div>
+      <div class="conf-date-ed">November 2026<br>Singapore</div>
+    </div>
+    <div class="conf-row">
+      <div class="conf-region-ed">Southeast Asia</div>
+      <div class="conf-info">
+        <h3>Techsauce Global Summit</h3>
+        <p>SEA's leading technology and innovation summit. Startups, investors and enterprise leaders setting the regional innovation agenda.</p>
+        <div class="conf-tags-ed"><span class="conf-tag-ed">Tech</span><span class="conf-tag-ed">Startups</span><span class="conf-tag-ed">Innovation</span></div>
+      </div>
+      <div class="conf-date-ed">2026<br>Bangkok, Thailand</div>
+    </div>
+    <div class="conf-row">
+      <div class="conf-region-ed">Global Fashion</div>
+      <div class="conf-info">
+        <h3>Première Vision Paris</h3>
+        <p>The world's premier fabric and fashion sourcing show. Where European buyers meet Asian suppliers. Twice yearly.</p>
+        <div class="conf-tags-ed"><span class="conf-tag-ed">Fashion</span><span class="conf-tag-ed">Sourcing</span><span class="conf-tag-ed">Manufacturing</span></div>
+      </div>
+      <div class="conf-date-ed">Biannual<br>Paris, France</div>
+    </div>
+    <div class="conf-row">
+      <div class="conf-region-ed">Private Equity</div>
+      <div class="conf-info">
+        <h3>Private Equity Asia Forum</h3>
+        <p>Asia's top PE leaders discuss value creation, board seats, and emerging market strategy. Invitation-level credibility required.</p>
+        <div class="conf-tags-ed"><span class="conf-tag-ed">PE</span><span class="conf-tag-ed">Investment</span><span class="conf-tag-ed">Boards</span></div>
+      </div>
+      <div class="conf-date-ed">June 23, 2026<br>Singapore</div>
+    </div>
+    <div class="conf-row">
+      <div class="conf-region-ed">Vietnam</div>
+      <div class="conf-info">
+        <h3>Viet Industry 2026</h3>
+        <p>International exhibition connecting Vietnam's industrial supply chain with global technology and manufacturing partners from 20+ countries.</p>
+        <div class="conf-tags-ed"><span class="conf-tag-ed">Manufacturing</span><span class="conf-tag-ed">Supply Chain</span><span class="conf-tag-ed">Trade</span></div>
+      </div>
+      <div class="conf-date-ed">Sep 16–18, 2026<br>Hanoi, Vietnam</div>
+    </div>
+    <div class="conf-row">
+      <div class="conf-region-ed">Business Asia</div>
+      <div class="conf-info">
+        <h3>Business Show Asia</h3>
+        <p>8,000+ attendees, 250 exhibitors. Speakers from Google, PayPal, DHL. The cross-industry executive summit for Southeast Asia.</p>
+        <div class="conf-tags-ed"><span class="conf-tag-ed">Business</span><span class="conf-tag-ed">Networking</span><span class="conf-tag-ed">Growth</span></div>
+      </div>
+      <div class="conf-date-ed">Aug 26–27, 2026<br>Singapore</div>
+    </div>
+  </div>
+  <div class="sprint-editorial">
+    <div class="sprint-ed-left">
+      <h3>The Boomzai Event Content Package</h3>
+      <p>Pre-event positioning. Live content strategy. Post-event explosion. One conference becomes 3 weeks of authority content — while competitors post a single selfie and go home. Available standalone or as an add-on to any monthly package.</p>
+    </div>
+    <div class="sprint-ed-price">
+      <div class="sprint-price-num">$499</div>
+      <div class="sprint-price-label">per event</div>
+      <a href="#cta" style="display:inline-block;margin-top:20px;padding:14px 28px;background:var(--accent);color:var(--paper);font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.15em;text-transform:uppercase;text-decoration:none;transition:all .25s;cursor:none;" onmouseover="this.style.opacity='.8'" onmouseout="this.style.opacity='1'">Add To Any Plan ↗</a>
+    </div>
+  </div>
+</section>
+
+<!-- CASE STUDIES -->
+<section class="editorial-section cases-editorial reveal" id="cases">
+  <div class="section-roman"><span class="num">IV.</span> Client Results</div>
+  <div class="cases-header">
+    <h2 class="cases-h2">Results that make <em>competitors uncomfortable.</em></h2>
+    <p class="cases-intro">Two executives. Two industries. Three outcomes that changed how their industries see them. Documented. Verifiable. Repeatable.</p>
+  </div>
+
+  <div class="case-editorial reveal">
+    <div class="case-top-bar">
+      <div class="case-tag-ed">Fashion & Garment · Guangzhou, China · Authority Package · 90 days</div>
+      <div class="case-results-ed">
+        <div class="result-ed"><div class="result-ed-num">724%</div><div class="result-ed-label">Profile views</div></div>
+        <div class="result-ed"><div class="result-ed-num">€140K</div><div class="result-ed-label">Contract won</div></div>
+        <div class="result-ed"><div class="result-ed-num">1 panel</div><div class="result-ed-label">Speaking invite</div></div>
+      </div>
+    </div>
+    <h2 class="case-title-ed">The Supplier <em>Europe Couldn't Stop Calling</em></h2>
+    <div class="case-meta-ed">
+      <div class="case-meta-ed-item"><strong>W.C.</strong> — General Manager</div>
+      <div class="case-meta-ed-item">Package: <strong>Authority $799/mo</strong></div>
+      <div class="case-meta-ed-item">Timeline: <strong>90 days</strong></div>
+      <div class="case-meta-ed-item">Sprint: <strong>Première Vision Paris</strong></div>
+    </div>
+    <div class="case-body-ed">
+      <div class="case-story-ed">
+        <p>W.C. had spent 16 years building a garment operation that could outperform competitors on quality, lead time, and compliance. His factory told a story of serious capability. His LinkedIn did not.</p>
+        <p>European buyers who visited were impressed in person. Between meetings — nothing. No content. No voice. <strong>No reason to think of him when a new sourcing contract opened.</strong></p>
+        <p>We rebuilt his foundation and extracted 16 years of manufacturing expertise through monthly interviews — sustainable sourcing realities, supply chain reliability, quality philosophy that no sales pitch could communicate as powerfully as a well-written weekly post.</p>
+        <p>Then we ran the Boomzai Event Content Package around Première Vision Paris. He wasn't there in person. His content was. By the time buyers landed back at their desks, W.C. was already in their feed — and they already trusted him.</p>
+        <div class="case-quote-ed">
+          <p>"Two buyers told me they'd been reading my posts for weeks before they reached out. They already trusted me before we spoke."</p>
+          <cite>— W.C., General Manager · Guangzhou, China</cite>
+        </div>
+      </div>
+      <div class="case-outcomes-ed">
+        <div class="outcome-ed"><span class="outcome-ed-label">Monthly impressions</span><span class="outcome-ed-value highlight">0 → 38,000</span></div>
+        <div class="outcome-ed"><span class="outcome-ed-label">Profile views</span><span class="outcome-ed-value highlight">+724% in 90 days</span></div>
+        <div class="outcome-ed"><span class="outcome-ed-label">New followers</span><span class="outcome-ed-value">+1,180 European buyers & sourcing directors</span></div>
+        <div class="outcome-ed"><span class="outcome-ed-label">Inbound buyer conversations</span><span class="outcome-ed-value highlight">4 via LinkedIn DM</span></div>
+        <div class="outcome-ed"><span class="outcome-ed-label">Contract outcome</span><span class="outcome-ed-value highlight">€140,000 pilot · Dutch fashion group</span></div>
+        <div class="outcome-ed"><span class="outcome-ed-label">Speaking invitation</span><span class="outcome-ed-value">Vietnam Manufacturing Summit — panelist</span></div>
+        <div class="outcome-ed"><span class="outcome-ed-label">Event Content Package ROI</span><span class="outcome-ed-value highlight">$499 → direct deal pipeline</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="case-editorial reveal" style="margin-top:2px;">
+    <div class="case-top-bar">
+      <div class="case-tag-ed">Finance & Investment · Singapore · Executive PR Package · 5 months</div>
+      <div class="case-results-ed">
+        <div class="result-ed"><div class="result-ed-num">190K</div><div class="result-ed-label">Total impressions</div></div>
+        <div class="result-ed"><div class="result-ed-num">1 board</div><div class="result-ed-label">Appointed director</div></div>
+        <div class="result-ed"><div class="result-ed-num">3 stages</div><div class="result-ed-label">Speaking invites</div></div>
+      </div>
+    </div>
+    <h2 class="case-title-ed">The CFO Who Stopped <em>Waiting To Be Discovered</em></h2>
+    <div class="case-meta-ed">
+      <div class="case-meta-ed-item"><strong>S.L.</strong> — Chief Financial Officer</div>
+      <div class="case-meta-ed-item">Package: <strong>Executive PR $1,999/mo</strong></div>
+      <div class="case-meta-ed-item">Timeline: <strong>5 months</strong></div>
+      <div class="case-meta-ed-item">Sprint: <strong>Singapore Fintech Festival</strong></div>
+    </div>
+    <div class="case-body-ed">
+      <div class="case-story-ed">
+        <p>S.L. had 20 years of institutional finance experience across Singapore, Jakarta, and Kuala Lumpur. Cross-border capital strategy. Portfolio risk. A track record any board would want. No board seat. No speaking invitations.</p>
+        <p>She kept being told to raise her profile. <strong>Nobody told her how.</strong></p>
+        <p>We sharpened her positioning to one specific angle: cross-border capital strategy across ASEAN growth corridors. Not another generic CFO voice. The authority on what Western capital gets wrong about Southeast Asia.</p>
+        <p>In Month 3 we activated the Event Content Package around the Singapore Fintech Festival. Her impressions that month alone exceeded her previous three years of LinkedIn activity combined. By Month 4 the board enquiries started arriving — not from cold outreach, but from people who'd been reading her for weeks.</p>
+        <div class="case-quote-ed">
+          <p>"I spent three years trying to get a board seat through my network. Five months of the right visibility did what three years of coffee meetings couldn't."</p>
+          <cite>— S.L., CFO · Singapore</cite>
+        </div>
+      </div>
+      <div class="case-outcomes-ed">
+        <div class="outcome-ed"><span class="outcome-ed-label">Total impressions</span><span class="outcome-ed-value highlight">0 → 190,000 over 5 months</span></div>
+        <div class="outcome-ed"><span class="outcome-ed-label">Follower growth</span><span class="outcome-ed-value">+2,100 · PE partners, finance professionals, search directors</span></div>
+        <div class="outcome-ed"><span class="outcome-ed-label">Speaking invitations</span><span class="outcome-ed-value highlight">2 panels + 1 CFO summit keynote</span></div>
+        <div class="outcome-ed"><span class="outcome-ed-label">Board enquiries</span><span class="outcome-ed-value highlight">3 inbound from executive search firms</span></div>
+        <div class="outcome-ed"><span class="outcome-ed-label">Career outcome</span><span class="outcome-ed-value highlight">Independent Director · Singapore-listed fintech</span></div>
+        <div class="outcome-ed"><span class="outcome-ed-label">Business outcome</span><span class="outcome-ed-value">2 portfolio companies → fractional CFO advisory</span></div>
+        <div class="outcome-ed"><span class="outcome-ed-label">Board seat timeline</span><span class="outcome-ed-value highlight">Secured within 4 months of launch</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PACKAGES -->
+<section class="editorial-section packages-editorial reveal" id="packages">
+  <div class="section-roman"><span class="num">V.</span> The Investment</div>
+  <div class="pkg-header-ed">
+    <h2 class="pkg-h2-ed">Choose how <em>impossible</em> you want to be to ignore.</h2>
+    <p class="pkg-intro-ed">Every package includes your free Visibility Audit. No long-term contracts. Cancel any time — though nobody ever wants to.</p>
+  </div>
+  <div class="pkg-grid-ed">
+    <div class="pkg-card-ed">
+      <span class="pkg-badge-ed">Foundation</span>
+      <div class="pkg-name-ed">Visible</div>
+      <div class="pkg-desc-ed">Clean up your presence before you grow it. The entry point that converts — because the transformation is what makes clients upgrade.</div>
+      <div class="pkg-price-ed">
+        <div class="pkg-amount-ed">$299</div>
+        <div class="pkg-period-ed">one-time</div>
+      </div>
+      <ul class="pkg-features-ed">
+        <li>Complete resume transformation</li>
+        <li>LinkedIn profile overhaul</li>
+        <li>Headline, About & Featured rewrite</li>
+        <li>Google presence recommendations</li>
+        <li>30-day visibility roadmap</li>
+        <li class="off">Ongoing content creation</li>
+        <li class="off">Engagement management</li>
+      </ul>
+      <a href="#cta" class="pkg-cta-ed">Start Here ↗</a>
+    </div>
+    <div class="pkg-card-ed featured-ed">
+      <span class="pkg-badge-ed">Most Popular</span>
+      <div class="pkg-name-ed">Authority</div>
+      <div class="pkg-desc-ed">For executives ready to become the most recognized name in their niche. The package that generates inbound.</div>
+      <div class="pkg-price-ed">
+        <div class="pkg-amount-ed">$799</div>
+        <div class="pkg-period-ed">per month</div>
+      </div>
+      <ul class="pkg-features-ed">
+        <li>Everything in Visible — included</li>
+        <li>12 LinkedIn posts per month</li>
+        <li>1 long-form article per month</li>
+        <li>Monthly video interview — 30 min</li>
+        <li>Industry news monitoring</li>
+        <li>Engagement management</li>
+        <li>SEO & LLM content optimization</li>
+        <li>Monthly performance report</li>
+      </ul>
+      <a href="#cta" class="pkg-cta-ed">Become Unmissable ↗</a>
+    </div>
+    <div class="pkg-card-ed">
+      <span class="pkg-badge-ed">Full Service</span>
+      <div class="pkg-name-ed">Executive PR</div>
+      <div class="pkg-desc-ed">Complete command of your industry narrative. For leaders who want the world to know their name.</div>
+      <div class="pkg-price-ed">
+        <div class="pkg-amount-ed">$1,999</div>
+        <div class="pkg-period-ed">per month</div>
+      </div>
+      <ul class="pkg-features-ed">
+        <li>Everything in Authority — included</li>
+        <li>20 posts + articles per month</li>
+        <li>PR angles & media pitching</li>
+        <li>Speaking opportunity research</li>
+        <li>Conference identification strategy</li>
+        <li>Community & network management</li>
+        <li>Full reputation architecture</li>
+      </ul>
+      <a href="#cta" class="pkg-cta-ed">Apply For This Tier ↗</a>
+    </div>
+  </div>
+</section>
+
+<!-- SEO SECTION -->
+<section class="seo-editorial reveal">
+  <div class="section-roman" style="color:rgba(245,240,232,.5);margin-bottom:56px;"><span class="num" style="border-color:rgba(92,107,90,.4);color:rgba(92,107,90,.9);">—</span> Visibility Beyond LinkedIn</div>
+  <div class="seo-grid-ed">
+    <div class="seo-left-ed">
+      <h2>Found on Google.<br><em>Named by AI.</em><br>Quoted everywhere.</h2>
+      <p>In 2026, when someone asks ChatGPT, Perplexity or Google who the leading expert in your field is — <strong>your name needs to come up.</strong></p>
+      <p>We build your digital footprint across every surface where your buyers are searching — not just social media.</p>
+    </div>
+    <div class="seo-list-ed">
+      <div class="seo-item-ed">
+        <h4>Google Search Optimization</h4>
+        <p>Long-form articles and LinkedIn content engineered with the keywords your buyers search. Your name ranks for your expertise.</p>
+      </div>
+      <div class="seo-item-ed">
+        <h4>LLM Visibility — ChatGPT, Perplexity & Claude</h4>
+        <p>AI tools are replacing Google for research. We structure your content so AI models cite you when asked about your industry.</p>
+      </div>
+      <div class="seo-item-ed">
+        <h4>Knowledge Panel & Digital PR</h4>
+        <p>Media placements and consistent publishing that signals authority to both search algorithms and AI training data.</p>
+      </div>
+      <div class="seo-item-ed">
+        <h4>Cross-Platform Authority Signals</h4>
+        <p>LinkedIn, newsletter, podcast appearances — a coordinated presence that compounds over time and builds switching costs.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT / OUR STORY -->
+<section class="editorial-section about-editorial reveal" id="about">
+  <div class="section-roman"><span class="num">—</span> Our Story</div>
+  <div class="about-grid">
+    <div class="about-left">
+      <h2>Built from inside<br>the rooms where<br><em>decisions are made.</em></h2>
+      <p>For sixteen years, I worked where global decisions are made.</p>
+      <p>Across five continents — Latin America and the Caribbean, North America, Europe, Africa, and Asia Pacific — I built communications and knowledge strategy for institutions including the <strong>World Bank, IFC, Goldman Sachs,</strong> and the <strong>Global Infrastructure Hub.</strong> Geneva boardrooms. Washington policy floors. Market-building in Senegal and Kenya. Development corridors in Nepal, Romania, Thailand, and Vietnam.</p>
+      <p>In every one of those rooms, I watched the same thing happen.</p>
+      <p>Brilliant executives — people who had built real things, moved real capital, shaped policy that affected millions — were invisible outside their immediate circle. Not because they lacked substance. Because the world had no signal for it.</p>
+      <p>The analyst who spent a decade restructuring infrastructure debt across three continents. The founder who took a company from Bucharest to a US exit. The operator who understood the real mechanics of development finance better than the consultants writing about it from afar.</p>
+      <p>All of them carrying expertise that could fill rooms. None of them owning the rooms they deserved.</p>
+      <p>That gap — between what people have built and what the world can see — is what Boomzai was created to close.</p>
+      <p>At the World Bank, I led award-winning knowledge systems and communication campaigns that changed how 40,000 staff across 170 countries access and apply institutional expertise. I have advised ministries on digital transformation, designed innovation programs across continents, developed podcasts and video series, and managed media relationships under conditions where getting it wrong had real consequences.</p>
+      <p>Certified community manager. Communications executive. Marketing strategist. Everything I built was for organizations with high stakes, serious audiences, and zero tolerance for noise. That is the standard we bring to every client.</p>
+      <div class="about-closing">
+        <p>We built Boomzai because the world's best executives deserve a presence that matches what they have actually built.</p>
+        <p style="margin-top:20px;font-family:'IBM Plex Mono',monospace;font-size:13px;letter-spacing:.06em;font-style:normal;color:var(--ink-light);">— <a href="https://www.linkedin.com/in/kmexpert/" target="_blank" rel="noopener" style="color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent-rule);padding-bottom:1px;transition:opacity .2s;" onmouseover="this.style.opacity='.6'" onmouseout="this.style.opacity='1'">Frederic Lafleur-Parfaite</a>, Principal</p>
+      </div>
+    </div>
+    <div class="about-right">
+      <div class="about-promise">
+        <h4>The team behind <em>your</em> presence</h4>
+        <p>Our team members have held senior roles at the world's leading PR firms, international news organizations, and global communications agencies. They work with Boomzai selectively and confidentially — the same standard they apply in their primary careers. You get the caliber of people who have operated at the highest levels. Without the agency overhead. Without the conflict of interest. And without anyone putting their name above yours.</p>
+      </div>
+      <div class="about-promise">
+        <h4><em>Your voice</em> stays yours.</h4>
+        <p>We extract what you know, what you believe, and how you say it — and we protect that in everything we produce. If it doesn't sound like you, it doesn't go out.</p>
+      </div>
+      <div class="about-promise">
+        <h4>No conflict of interest. <em>Ever.</em></h4>
+        <p>We work with a deliberately small number of clients. We will never represent two executives competing in the same space. Your positioning is yours exclusively.</p>
+      </div>
+      <div class="about-promise">
+        <h4>Not left to <em>automation.</em></h4>
+        <p>We use tools intelligently. But nothing leaves without a human editor who understands your industry, your audience, and your reputation. And nothing goes live without your approval. Every post, every article, every piece of content that carries your name has been read, refined, and approved — by a human on our side, and by you. <strong>There are no hallucinations published under your name.</strong></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NOT FOR EVERYONE -->
+<div class="not-editorial reveal">
+  <div class="not-ed-title">This is not for <em>everyone.</em></div>
+  <div class="not-list-ed">
+    <div class="not-ed-col-label">What we are not</div>
+    <div class="not-ed-item">Ghostwriting fluff nobody reads</div>
+    <div class="not-ed-item">Random posting without strategy</div>
+    <div class="not-ed-item">Vanity metrics over real outcomes</div>
+    <div class="not-ed-item">A service for people who want shortcuts</div>
+  </div>
+  <div class="for-list-ed">
+    <div class="not-ed-col-label">Who this is for</div>
+    <div class="for-ed-item">Founders who know being great isn't enough — you have to be seen as great</div>
+    <div class="for-ed-item">Executives tired of watching less qualified people get their opportunities</div>
+    <div class="for-ed-item">Professionals sitting on expertise that never leaves their head</div>
+    <div class="for-ed-item">Leaders ready to become impossible to ignore</div>
+  </div>
+</div>
+
+<!-- FINAL CTA -->
+<section class="cta-editorial reveal" id="cta">
+  <div class="section-roman"><span class="num">VI.</span> Get In Touch</div>
+  <h2 class="cta-h2-ed">
+    Find out exactly<br>
+    <em>how invisible</em>
+    <span class="indent"><span class="outline-ed">you are.</span></span>
+  </h2>
+  <div class="cta-body-ed">
+    <div class="cta-left-ed">
+      <p>Enter your LinkedIn URL. In <strong>24 hours</strong> you'll have a complete Visibility Audit — resume, LinkedIn, Google presence, and exactly what it's costing you.</p>
+      <p style="margin-top:16px;"><strong>Free. No pitch. No obligation.</strong> Just the truth about where you stand and what's possible.</p>
+    </div>
+    <div class="cta-right-ed">
+      <div class="audit-form-ed" id="auditForm">
+        <input type="text" class="audit-input-ed" id="auditName" placeholder="Your name" autocomplete="name">
+        <input type="email" class="audit-input-ed" id="auditEmail" placeholder="Your email" autocomplete="email">
+        <input type="text" class="audit-input-ed" id="auditLinkedin" placeholder="linkedin.com/in/yourprofile">
+        <button class="audit-btn-ed" id="auditBtn">Send My Free Audit →</button>
+      </div>
+      <div id="auditSuccess" style="display:none;max-width:480px;padding:28px 0;border-top:2px solid var(--accent);">
+        <p style="font-family:'Libre Baskerville',serif;font-size:20px;font-style:italic;color:var(--ink);line-height:1.5;margin-bottom:12px;">We'll send your audit within 24 hours.</p>
+        <p style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--ink-faint);letter-spacing:.06em;line-height:1.6;">Check your inbox — and your spam folder just in case.<br>No pitch. No obligation. Just clarity.</p>
+      </div>
+      <p class="audit-note-ed" id="auditNote">Free — delivered in 24 hours — no spam, ever</p>
+      <p style="margin-top:20px;font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--ink-faint);letter-spacing:.06em;">Prefer to speak directly? <a href="https://calendly.com/boomzai/visibility-call" target="_blank" rel="noopener" style="color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent-rule);">Book a 15-minute call ↗</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- CLOSING -->
+<div class="closing-editorial">
+  <p class="closing-text">Right now, you're <span class="non-italic">either building visibility</span><br>or you're being invisible.<br><em>There is no in-between.</em></p>
+  <div class="closing-arrow">↗</div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div>
+    <div class="foot-logo-ed">BOOMZAI</div>
+    <div class="foot-tagline-ed">We make you impossible to ignore.</div>
+  </div>
+  <ul class="foot-nav-ed">
+    <li><a href="#problem">Problem</a></li>
+    <li><a href="#how">Process</a></li>
+    <li><a href="#cases">Results</a></li>
+    <li><a href="#packages">Packages</a></li>
+    <li><a href="#cta">Free Audit</a></li>
+  </ul>
+  <div class="foot-copy-ed">© 2026 Boomzai. All rights reserved.</div>
+</footer>
+
+<script>
+// Custom cursor — desktop only
+const isMobile = window.matchMedia('(max-width:768px)').matches;
+const cur = document.getElementById('cur');
+const ring = document.getElementById('cur-ring');
+
+if (!isMobile && cur && ring) {
+  let mx=0,my=0,rx=0,ry=0;
+  document.addEventListener('mousemove',e=>{
+    mx=e.clientX; my=e.clientY;
+    cur.style.left=mx+'px'; cur.style.top=my+'px';
+  });
+  (function loop(){
+    rx+=(mx-rx)*.12; ry+=(my-ry)*.12;
+    ring.style.left=rx+'px'; ring.style.top=ry+'px';
+    requestAnimationFrame(loop);
+  })();
+  document.querySelectorAll('a,button,.pain-editorial,.pkg-card-ed,.conf-row,.step-editorial,.service-ed').forEach(el=>{
+    el.addEventListener('mouseenter',()=>{
+      ring.style.transform='translate(-50%,-50%) scale(1.6)';
+      ring.style.borderColor='rgba(17,16,9,.6)';
+    });
+    el.addEventListener('mouseleave',()=>{
+      ring.style.transform='translate(-50%,-50%) scale(1)';
+      ring.style.borderColor='rgba(17,16,9,.35)';
+    });
+  });
+}
+
+// Nav scroll effect — detects light vs dark sections
+const nav = document.getElementById('nav');
+const darkSections = [
+  document.querySelector('.reframe-editorial'),
+  document.querySelector('.system-editorial'),
+  document.querySelector('.seo-editorial'),
+  document.querySelector('.trusted-banner'),
+  document.querySelector('.closing-editorial')
+].filter(Boolean);
+
+function updateNav() {
+  if (window.scrollY < 60) {
+    nav.classList.remove('scrolled','scrolled-dark');
+    return;
+  }
+  const navBottom = nav.getBoundingClientRect().bottom;
+  let onDark = false;
+  darkSections.forEach(section => {
+    const rect = section.getBoundingClientRect();
+    if (rect.top <= navBottom && rect.bottom >= 0) onDark = true;
+  });
+  nav.classList.toggle('scrolled', !onDark);
+  nav.classList.toggle('scrolled-dark', onDark);
+}
+window.addEventListener('scroll', updateNav, { passive: true });
+updateNav();
+
+// Hamburger menu
+const hamburger = document.getElementById('hamburger');
+const mobileMenu = document.getElementById('mobileMenu');
+
+if (hamburger && mobileMenu) {
+  hamburger.addEventListener('click', () => {
+    hamburger.classList.toggle('open');
+    mobileMenu.classList.toggle('open');
+    document.body.style.overflow = mobileMenu.classList.contains('open') ? 'hidden' : '';
+  });
+  // Close on link click
+  mobileMenu.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => {
+      hamburger.classList.remove('open');
+      mobileMenu.classList.remove('open');
+      document.body.style.overflow = '';
+    });
+  });
+}
+
+// Audit form — 4-field with email send
+const auditBtn = document.getElementById('auditBtn');
+const auditForm = document.getElementById('auditForm');
+const auditSuccess = document.getElementById('auditSuccess');
+const auditNote = document.getElementById('auditNote');
+
+function showFieldError(field, msg) {
+  field.style.borderColor = 'var(--accent)';
+  field.placeholder = msg;
+  setTimeout(() => {
+    field.style.borderColor = '';
+    field.placeholder = field.dataset.placeholder;
+  }, 2800);
+}
+
+if (auditBtn) {
+  // Store original placeholders
+  const fields = ['auditName','auditEmail','auditLinkedin'];
+  fields.forEach(id => {
+    const el = document.getElementById(id);
+    if (el) el.dataset.placeholder = el.placeholder;
+  });
+
+  auditBtn.addEventListener('click', () => {
+    const name     = document.getElementById('auditName');
+    const email    = document.getElementById('auditEmail');
+    const linkedin = document.getElementById('auditLinkedin');
+
+    // Validate required fields
+    if (!name.value.trim()) { showFieldError(name, 'Please enter your name'); return; }
+    if (!email.value.trim() || !email.value.includes('@')) { showFieldError(email, 'Please enter a valid email'); return; }
+    if (!linkedin.value.trim()) { showFieldError(linkedin, 'Please enter your LinkedIn URL'); return; }
+
+    // Build email body
+    const body = [
+      'Name: ' + name.value.trim(),
+      'Email: ' + email.value.trim(),
+      'LinkedIn: ' + linkedin.value.trim()
+    ].join('\n');
+
+    // Send via mailto (replace with fetch to your backend/Formspree/Make.com endpoint)
+    const mailto = 'mailto:audit@boomzai.com'
+      + '?subject=' + encodeURIComponent('Visibility Audit Request — ' + name.value.trim())
+      + '&body=' + encodeURIComponent(body);
+
+    window.location.href = mailto;
+
+    // Show success state
+    auditForm.style.display = 'none';
+    if (auditNote) auditNote.style.display = 'none';
+    if (auditSuccess) auditSuccess.style.display = 'block';
+  });
+}
+const obs = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+}, { threshold: 0.07 });
+document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+</script>
+</body>
+</html>
